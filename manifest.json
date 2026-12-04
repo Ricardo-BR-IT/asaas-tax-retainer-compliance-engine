@@ -1,0 +1,29 @@
+{
+  "slug": "asaas-tax-retainer-compliance-engine",
+  "name": "Asaas-Tax-Retainer-Compliance-Engine",
+  "platform": "asaas",
+  "niche": "Asaas Ecossistema & Pagamentos • B2B Tax Automation & Fiscal Compliance",
+  "pitch_summary": "Automates the calculation and withholding of federal taxes (IRRF, CSLL, PIS, COFINS) on B2B invoices, ensuring precise net-payout reconciliation and automated NFS-e issuance via Asaas API.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "calculate_withholding_tax_liability",
+    "generate_net_payout_split",
+    "sync_fiscal_compliance_report"
+  ],
+  "sample_payload": {
+    "invoice_value": 5000.0,
+    "tax_regime": "lucro_presumido",
+    "service_code": "1.07",
+    "apply_irrf": true,
+    "apply_csll_pis_cofins": true,
+    "split_recipient_id": "cus_000123456789",
+    "is_deductible": false
+  },
+  "scopes": [
+    "payments_read",
+    "payments_write",
+    "invoices_write",
+    "financial_reports_read"
+  ],
+  "payment_url": "https://buy.stripe.com/14AdRbbslaOmfcE7k79MY0B"
+}
